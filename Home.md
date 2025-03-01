@@ -24,12 +24,12 @@ Before running the pipeline, ensure that your working directory contains the fol
 
 - **Environmental Factors File**  
   A CSV file containing environmental or topographic covariates for each population. It must include the following five columns: 
-* `Plot_ID` a unique identifier for each population.
-* `Pair_ID` a unique identifier for each population pair (if you sampled population pairs). This information is not provided to BayPass. If you did not sample population pairs, simply leave this column blank.
-* `Latitude` This information is not provided to BayPass. Leave the column blank if you lack this info.
-* `Longitude` This information is not provided to BayPass. Leave the column blank if you lack this info.
-* `elevation` This information is not provided to BayPass. Leave the column blank if you lack this info.
-* One column for each environmental factor.  
+  1. `Plot_ID` a unique identifier for each population.
+  2. `Pair_ID` a unique identifier for each population pair (if you sampled population pairs). This information is not provided to BayPass. If you did not sample population pairs, simply leave this column blank.
+  3. `Latitude` This information is not provided to BayPass. Leave the column blank if you lack this info.
+  4. `Longitude` This information is not provided to BayPass. Leave the column blank if you lack this info.
+  5. `elevation` This information is not provided to BayPass. Leave the column blank if you lack this info.
+  6. One column for each environmental factor.  
   *Example:* `data/20250113_ACORN_dem_TOPO_by_POP_NT.csv`  
   The pipeline uses this file (and the list of factor names defined in `config.yaml`) to run univariate analyses for each covariate. It is hardcoded that columns 6 up to the last column contain environmental factors info.
 
