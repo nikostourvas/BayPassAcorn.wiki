@@ -36,7 +36,7 @@ Before running the pipeline, ensure that your working directory contains the fol
 - **Allele Frequency Table (Optional for Scatter Plots and WZA)**  
   A text file with allele frequency estimates per SNP and per population, which is required for generating the scatter plots and for the Weighted-Z Analysis (WZA).  
   *Example:* `data/ACORN_Qpet_1EA_test_AlleleFrequencyTable.txt`  
-  This is only needed if you plan to run the window-based WZA. It will be used in conjunction with the genomic windowing step. If you have a VarScan VCF you may create such a file using `Make_Frequency_Table.sh` from [acorn_poolseq_pipeline](https://github.com/nikostourvas/acorn_poolseq_pipeline/blob/singularity/Make_Frequency_Table.sh)
+  This is only needed if you want to produce scatter plots of allele frequencies vs environmental factors or plan to run the window-based WZA. If you have a VarScan VCF you may create such a file using `Make_Frequency_Table.sh` from [acorn_poolseq_pipeline](https://github.com/nikostourvas/acorn_poolseq_pipeline/blob/singularity/Make_Frequency_Table.sh)
 
 
 > **Note:** If your file names or formats differ from the examples, update the paths and any relevant parameters in the `config.yaml` file accordingly.
